@@ -1,0 +1,5 @@
+GitHub 仓库地址：
+https://github.com/LaplaceYoung/Final-Project---Tencent-Advertising-Front-end-Elite-Class
+
+项目：Calendar Pro - 跨平台日历应用
+技术栈：React Native + Expo + TypeScript
